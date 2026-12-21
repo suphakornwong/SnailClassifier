@@ -156,7 +156,7 @@ def process_snail_data(top_class_name):
         speech_protect = INFO_CHERRY
         
     elif first_token == "Sarika_siamensis":
-        display_info = [" หอยทากสยาม หรือหอยดักดาน", " มีชื่อวิทยาศาสตร์คือ", " Sarika", " siamensis", " โดยจัดอยู่ในวงศ์", " Ariophantidae"]
+        display_info = ["Siamese common snail", " มีชื่อวิทยาศาสตร์คือ", " Sarika", " siamensis", " โดยจัดอยู่ในวงศ์", " Ariophantidae"]
         speech_protect = INFO_SARIKA
         
     elif first_token == "Lissachatina_fulica":
