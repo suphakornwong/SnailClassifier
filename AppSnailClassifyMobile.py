@@ -102,7 +102,7 @@ def main():
             family_display = spoken_tokens[5] if len(spoken_tokens) > 5 else "Unknown"
             
             # ใช้ st.success ให้กล่องข้อความดูโดดเด่นขึ้นบนมือถือ
-            st.success(f"**Name:** {display_name} (_{sci_name_display}_)  \n**Family:** {family_display}  \n**confidence:** {top_confidences[0]}")
+            st.success(f"**Name:** {display_name} ({sci_name_display})  \n**Family:** {family_display}  \n**confidence:** {top_confidences[0]}")
             
             # แสดงตาราง DataFrame
             df_result = pd.DataFrame({
