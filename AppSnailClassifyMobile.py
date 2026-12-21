@@ -50,7 +50,7 @@ def main():
         file_from_camera = st.camera_input("Take photos of pests", key="upload_camera")
         if file_from_camera is not None:
             uploaded_file = file_from_camera
-            st.markdown("<h6 style='text-align: center; color: gray;'>If you wish to use a different photo from your gallery, please tap the "Clear photo" button first; only then will you be able to upload a new image.</h5>", unsafe_allow_html=True)
+            st.markdown("<h6 style='text-align: center; color: gray;'>If you wish to use a different photo from your gallery, please tap the 'Clear photo' button first; only then will you be able to upload a new image.</h5>", unsafe_allow_html=True)
 
     if uploaded_file is not None:
         # บันทึกไฟล์ชั่วคราว
