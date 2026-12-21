@@ -94,7 +94,7 @@ def get_intro_button_html():
         }} 
     }}
     </script>
-    <button onclick="speakIntro()">🔊 แนะนำระบบ</button>
+    <button onclick="speakIntro()">🔊 System Introduction</button>
     """
 
 def process_snail_data(top_class_name):
@@ -152,11 +152,11 @@ def process_snail_data(top_class_name):
         speech_protect = INFO_AMBER_SUBULI_MARTEN
         
     elif first_token == "Pomacea_canaliculata":
-        display_info = [" หอยเชอรี่", " มีชื่อวิทยาศาสตร์คือ", " Pomacea", " canaliculata", " โดยจัดอยู่ในวงศ์", " Ampullariidae"]
+        display_info = [" Golden Apple Snail", " มีชื่อวิทยาศาสตร์คือ", " Pomacea", " canaliculata", " โดยจัดอยู่ในวงศ์", " Ampullariidae"]
         speech_protect = INFO_CHERRY
         
     elif first_token == "Sarika_siamensis":
-        display_info = [" หอยดักดาน หรือหอยทากสยาม", " มีชื่อวิทยาศาสตร์คือ", " Sarika", " siamensis", " โดยจัดอยู่ในวงศ์", " Ariophantidae"]
+        display_info = [" Siamese common snail", " มีชื่อวิทยาศาสตร์คือ", " Sarika", " siamensis", " โดยจัดอยู่ในวงศ์", " Ariophantidae"]
         speech_protect = INFO_SARIKA
         
     elif first_token == "Lissachatina_fulica":
