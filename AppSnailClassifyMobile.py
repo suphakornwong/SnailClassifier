@@ -98,7 +98,7 @@ def main():
             
             # ป้องกัน Error กรณี List index out of range ถ้าชื่อสั้นกว่าปกติ
             display_name = spoken_tokens[0]
-            sci_name_display = f"_{spoken_tokens[2]} {spoken_tokens[3]}_" if len(spoken_tokens) > 3 else ""
+            sci_name_display = f"{spoken_tokens[2]} {spoken_tokens[3]}" if len(spoken_tokens) > 3 else ""
             family_display = spoken_tokens[5] if len(spoken_tokens) > 5 else "Unknown"
             
             # ใช้ st.success ให้กล่องข้อความดูโดดเด่นขึ้นบนมือถือ
