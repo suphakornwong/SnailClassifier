@@ -342,7 +342,7 @@ def get_tts_html_script(snail_data, confidence_text, uploaded_file_exists):
         {'speakMultilingual();' if uploaded_file_exists else ''}
     }});
     </script>
-    <button onclick="speechprotect()" style="width: 220px; height: 65px; font-size: 20px;">🔊 การป้องกันและกำจัด</button>
+    <button onclick="speechprotect()" style="width: 220px; height: 65px; font-size: 20px;">🔊 Pest Control</button>
     """
 
     return html_code
